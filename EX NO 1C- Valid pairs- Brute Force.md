@@ -25,12 +25,16 @@ check if the absolute difference |nums[i] - nums[j]| == k.
 
 If true, increment count by 1.
 
-5.Display the total count of such pairs and stop the program.
+5.Display the total count of such pairs and stop the program. 
 
 ## Program:
+```
 Program to count valid pairs with absolute difference k using Brute Force
 Developed by: DEVADHAARINI D
 Register Number: 212223230040
+```
+
+```
 
 import java.util.Scanner;
 public class CountPairsWithDifference {
@@ -43,7 +47,7 @@ public class CountPairsWithDifference {
                     count++;
                 }
             }
-
+            
         }
         return count;
     }
@@ -61,8 +65,12 @@ public class CountPairsWithDifference {
     }
 }
 
+```
+
 ## Output:
-https://github.com/user-attachments/assets/71cc1b06-d4e6-422a-8707-63a95b3a879b
+
+<img width="396" height="290" alt="image" src="https://github.com/user-attachments/assets/71cc1b06-d4e6-422a-8707-63a95b3a879b" />
+
 
 ## Result:
 The program successfully implemented and the expected output is verified.
