@@ -20,13 +20,15 @@ If the total number of elements (m + n) is even, skip (m + n)/2 - 1 elements, th
 
 If (m + n) is odd, skip (m + n)/2 elements, then take the next smallest element as the median.
 
-5.Display the computed median and stop the program.
+5.Display the computed median and stop the program.  
 
 ## Program:
+```
 Program to find the median of two sorted arrays using Divide and Conquer
 Developed by: DEVADHAARINI D
 Register Number: 212223230040
-
+```
+```
 import java.util.Scanner;
 
 public class Solution {
@@ -67,29 +69,36 @@ public class Solution {
         Scanner sc = new Scanner(System.in);
         Solution sol = new Solution();
 
+        // Input for nums1
+        //System.out.print("Enter size of first sorted array: ");
         int m = sc.nextInt();
         int[] nums1 = new int[m];
-
+        //System.out.println("Enter " + m + " sorted integers for first array:");
         for (int i = 0; i < m; i++) {
             nums1[i] = sc.nextInt();
         }
 
+        // Input for nums2
+        //System.out.print("Enter size of second sorted array: ");
         int n = sc.nextInt();
         int[] nums2 = new int[n];
-
+        //System.out.println("Enter " + n + " sorted integers for second array:");
         for (int i = 0; i < n; i++) {
             nums2[i] = sc.nextInt();
         }
 
+        // Find and display the median
         double median = sol.findMedianSortedArrays(nums1, nums2);
         System.out.println("Median of the two sorted arrays = " + median);
-
+        
         sc.close();
     }
 }
 
+```
+
 ## Output:
-https://github.com/user-attachments/assets/d430c9c0-0455-4220-811f-1a6ab58b32f7
+<img width="883" height="330" alt="image" src="https://github.com/user-attachments/assets/d430c9c0-0455-4220-811f-1a6ab58b32f7" />
 
 ## Result:
 The program successfully implemented and the expected output is verified.
