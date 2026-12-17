@@ -1,21 +1,15 @@
-EX 1A Print All Numbers
+# EX 1A Print All Numbers
+## DATE: 07.10.2026
+## AIM:
+To Write a Java program that takes an integer input N from the user and prints all the numbers from 1 to N, separated by spaces, on a single line..
 
-DATE: 07.10.2026
-
-AIM:
-
-To Write a Java program that takes an integer input N from the user and
-prints all the numbers from 1 to N, separated by spaces, on a single
-line..
-
-Algorithm
-
+## Algorithm
 1.Start the program.
 
 2.Input an integer N from the user.
 
-3.Check condition: If N <= 0, display “Invalid input. N must be greater
-than 0.” and stop.
+3.Check condition:
+If N <= 0, display "Invalid input. N must be greater than 0." and stop.
 
 4.Initialize a variable i = 1.
 
@@ -27,15 +21,22 @@ Increment i by 1.
 
 End loop and stop the program.
 
-Program:
-
-Program to print numbers from 1 to N Developed by: DEVADHAARINI D
+## Program:
+Program to print numbers from 1 to N
+Developed by: DEVADHAARINI D
 Register Number: 212223230040
 
-import java.util.*; public class demo { public static void main(String
-args[]) { int N,i; Scanner sc=new Scanner(System.in); N=sc.nextInt();
-if(N<=0) { System.out.println(“Invalid input. N must be greater than
-0.”);
+import java.util.*;
+public class demo
+{
+    public static void main(String args[])
+    {
+        int N,i;
+        Scanner sc=new Scanner(System.in);
+        N=sc.nextInt();
+        if(N<=0)
+        {
+            System.out.println("Invalid input. N must be greater than 0.");
 
         }
         else{
@@ -44,39 +45,29 @@ if(N<=0) { System.out.println(“Invalid input. N must be greater than
             }
         }
     }
-
 }
 
-Output:
-
+## Output:
 https://github.com/user-attachments/assets/54163f54-8ab1-4383-ad7b-35428ac584b3
 
-Result:
-
+## Result:
 The program successfully print all the numbers from 1 to N.
 
-EX 1B Power of 2
+# EX 1B Power of 2
+## DATE: 07.10.2026
+## AIM:
+To write a Java program to for given constraints.Given an integer n, return true if it is a power of two. Otherwise, return false.
 
-DATE: 07.10.2026
+An integer n is a power of two, if there exists an integer x such that n == 2x.
 
-AIM:
-
-To write a Java program to for given constraints.Given an integer n,
-return true if it is a power of two. Otherwise, return false.
-
-An integer n is a power of two, if there exists an integer x such that n
-== 2x.
-
-Algorithm
-
+## Algorithm
 1.Start the program.
 
 2.Input an integer n from the user.
 
 3.Check if n is less than or equal to 0:
 
-If yes, display false and stop (since negative numbers and 0 are not
-powers of two).
+If yes, display false and stop (since negative numbers and 0 are not powers of two).
 
 4.Use bitwise operation:
 
@@ -86,10 +77,10 @@ If the result is 0, then n is a power of two; otherwise, it is not.
 
 5.Display the result (true or false) and stop the program.
 
-Program:
-
-Program to check if an integer is a power of two Developed by:
-DEVADHAARINI D Register Number: 212223230040
+## Program:
+Program to check if an integer is a power of two
+Developed by: DEVADHAARINI D
+Register Number: 212223230040
 
 import java.util.Scanner;
 
@@ -115,34 +106,26 @@ public class Solution {
 
         scanner.close();
     }
-
 }
 
-Output:
-
+## Output:
 https://github.com/user-attachments/assets/5ad4dd66-64a4-4aff-b00d-a9d51f790f20
 
-Result:
+## Result:
+The program successfully implemented and the expected output is verified.
 
-The program successfully implemented and the expected output is
-verified.
-
-EX 1C Valid Pairs using Brute Force Approach
-
-DATE: 07.10.2026
-
-AIM:
-
-To write a Java program to for given constraints. Given an integer array
-nums and an integer k, return the number of pairs (i, j) where i < j
-such that |nums[i] - nums[j]| == k.
+# EX 1C Valid Pairs using Brute Force Approach
+## DATE: 07.10.2026
+## AIM:
+To write a Java program to for given constraints.
+Given an integer array nums and an integer k, return the number of pairs (i, j) where i < j such that |nums[i] - nums[j]| == k.
 
 The value of |x| is defined as:
 
-x if x >= 0. -x if x < 0.
+x if x >= 0.
+-x if x < 0.
 
-Algorithm
-
+## Algorithm
 1.Start the program.
 
 2.Input the size of the array n, the n array elements, and an integer k.
@@ -151,22 +134,31 @@ Algorithm
 
 4.Compare each pair of elements:
 
-Use two loops: For each i from 0 to n-1, and for each j from i+1 to n-1,
+Use two loops:
+For each i from 0 to n-1,
+and for each j from i+1 to n-1,
 check if the absolute difference |nums[i] - nums[j]| == k.
 
 If true, increment count by 1.
 
 5.Display the total count of such pairs and stop the program.
 
-Program:
+## Program:
+Program to count valid pairs with absolute difference k using Brute Force
+Developed by: DEVADHAARINI D
+Register Number: 212223230040
 
-Program to count valid pairs with absolute difference k using Brute
-Force Developed by: DEVADHAARINI D Register Number: 212223230040
-
-import java.util.Scanner; public class CountPairsWithDifference { public
-static int countKDifference(int[] nums, int k) { //Type your code here
-int count=0; for(int i=0;i<nums.length;i++){ for(int
-j=i+1;j<nums.length;j++){ if(Math.abs(nums[i]-nums[j])==k){ count++; } }
+import java.util.Scanner;
+public class CountPairsWithDifference {
+    public static int countKDifference(int[] nums, int k) {
+        //Type your code here
+        int count=0;
+        for(int i=0;i<nums.length;i++){
+            for(int j=i+1;j<nums.length;j++){
+                if(Math.abs(nums[i]-nums[j])==k){
+                    count++;
+                }
+            }
 
         }
         return count;
@@ -183,59 +175,47 @@ j=i+1;j<nums.length;j++){ if(Math.abs(nums[i]-nums[j])==k){ count++; } }
         System.out.println(result);
         sc.close();
     }
-
 }
 
-Output:
-
+## Output:
 https://github.com/user-attachments/assets/71cc1b06-d4e6-422a-8707-63a95b3a879b
 
-Result:
+## Result:
+The program successfully implemented and the expected output is verified.
 
-The program successfully implemented and the expected output is
-verified.
-
-EX 1D Sorted Array using Divide and Conquer Approach.
-
-DATE: 07.10.2026
-
-AIM:
-
-To write a Java program to for given constraints. Given two sorted
-arrays nums1 and nums2 of size m and n respectively, return the median
-of the two sorted arrays.
+# EX 1D Sorted Array using Divide and Conquer Approach.
+## DATE: 07.10.2026
+## AIM:
+To write a Java program to for given constraints.
+Given two sorted arrays nums1 and nums2 of size m and n respectively, return the median of the two sorted arrays.
 
 The overall run time complexity should be O(log (m+n)).
 
-Algorithm
-
-1.Start the program. Read the sizes of two sorted arrays m and n, then
-input the elements of both arrays nums1 and nums2.
+## Algorithm
+1.Start the program.
+Read the sizes of two sorted arrays m and n, then input the elements of both arrays nums1 and nums2.
 
 2.Initialize two pointers p1 = 0 and p2 = 0 to traverse both arrays.
 
-3.Use a helper function getMin() to return the smaller of the current
-elements from both arrays and move the corresponding pointer forward.
+3.Use a helper function getMin() to return the smaller of the current elements from both arrays and move the corresponding pointer forward.
 
 4.Find the median:
 
-If the total number of elements (m + n) is even, skip (m + n)/2 - 1
-elements, then take the average of the next two smallest elements as the
-median.
+If the total number of elements (m + n) is even, skip (m + n)/2 - 1 elements, then take the average of the next two smallest elements as the median.
 
-If (m + n) is odd, skip (m + n)/2 elements, then take the next smallest
-element as the median.
+If (m + n) is odd, skip (m + n)/2 elements, then take the next smallest element as the median.
 
 5.Display the computed median and stop the program.
 
-Program:
-
+## Program:
 Program to find the median of two sorted arrays using Divide and Conquer
-Developed by: DEVADHAARINI D Register Number: 212223230040
+Developed by: DEVADHAARINI D
+Register Number: 212223230040
 
 import java.util.Scanner;
 
-public class Solution { private int p1 = 0, p2 = 0;
+public class Solution {
+    private int p1 = 0, p2 = 0;
 
     // Get the smaller value between nums1[p1] and nums2[p2], and move the pointer forward
     private int getMin(int[] nums1, int[] nums2) {
@@ -296,63 +276,54 @@ public class Solution { private int p1 = 0, p2 = 0;
 
         sc.close();
     }
-
 }
 
-Output:
-
+## Output:
 https://github.com/user-attachments/assets/d430c9c0-0455-4220-811f-1a6ab58b32f7
 
-Result:
+## Result:
+The program successfully implemented and the expected output is verified.
 
-The program successfully implemented and the expected output is
-verified.
+# EX 1E Integer Multiplication using Divide and Conquer Approach (Strassen’s algorithm).
+## DATE: 07.10.2026
+## AIM:
+To write a Java program to for given constraints.
+You are given two square matrices A and B of size n × n (where n is a power of 2). Your task is to compute their matrix product using Strassen’s Matrix Multiplication algorithm and return the resulting matrix.
 
-EX 1E Integer Multiplication using Divide and Conquer Approach (Strassen’s algorithm).
+Unlike traditional matrix multiplication which takes O(n3)O(n^3)O(n3) time, Strassen’s algorithm improves this by reducing the number of recursive multiplications from 8 to 7, achieving approximately O(n2.81)O(n^{2.81})O(n2.81) complexity.
 
-DATE: 07.10.2026
+## Algorithm
+1.Start the program.
+Read the size n (power of 2) and input two n × n matrices A and B.
 
-AIM:
+2.Divide each matrix into four submatrices:
+A11, A12, A21, A22 and B11, B12, B21, B22, each of size (n/2) × (n/2).
 
-To write a Java program to for given constraints. You are given two
-square matrices A and B of size n × n (where n is a power of 2). Your
-task is to compute their matrix product using Strassen’s Matrix
-Multiplication algorithm and return the resulting matrix.
+3.Compute seven intermediate products (M1 to M7) using Strassen’s formulas:
 
-Unlike traditional matrix multiplication which takes O(n3)O(n^3)O(n3)
-time, Strassen’s algorithm improves this by reducing the number of
-recursive multiplications from 8 to 7, achieving approximately
-O(n2.81)O(n^{2.81})O(n2.81) complexity.
-
-Algorithm
-
-1.Start the program. Read the size n (power of 2) and input two n × n
-matrices A and B.
-
-2.Divide each matrix into four submatrices: A11, A12, A21, A22 and B11,
-B12, B21, B22, each of size (n/2) × (n/2).
-
-3.Compute seven intermediate products (M1 to M7) using Strassen’s
-formulas:
-
-M1 = (A11 + A22) × (B11 + B22) M2 = (A21 + A22) × B11 M3 = A11 × (B12 -
-B22) M4 = A22 × (B21 - B11) M5 = (A11 + A12) × B22 M6 = (A21 - A11) ×
-(B11 + B12) M7 = (A12 - A22) × (B21 + B22)
+M1 = (A11 + A22) × (B11 + B22)
+M2 = (A21 + A22) × B11
+M3 = A11 × (B12 - B22)
+M4 = A22 × (B21 - B11)
+M5 = (A11 + A12) × B22
+M6 = (A21 - A11) × (B11 + B12)
+M7 = (A12 - A22) × (B21 + B22)
 
 4.Combine the results to form the resulting submatrices:
 
-C11 = M1 + M4 - M5 + M7 C12 = M3 + M5 C21 = M2 + M4 C22 = M1 + M3 - M2 +
-M6
+C11 = M1 + M4 - M5 + M7
+C12 = M3 + M5
+C21 = M2 + M4
+C22 = M1 + M3 - M2 + M6
 
 Then merge C11, C12, C21, C22 to get the final matrix C.
 
-5.Display the resultant matrix C as the product of A and B, and stop the
-program.
+5.Display the resultant matrix C as the product of A and B, and stop the program.
 
-Program:
-
-Program to multiply two matrices using Strassen’s algorithm Developed
-by: DEVADHAARINI D Register Number: 212223230040
+## Program:
+Program to multiply two matrices using Strassen's algorithm
+Developed by: DEVADHAARINI D
+Register Number: 212223230040
 
 import java.util.Scanner;
 
@@ -465,14 +436,10 @@ public class StrassenMatrix {
         System.out.println("Result of Strassen Matrix Multiplication:");
         printMatrix(result);
     }
-
 }
 
-Output:
-
+## Output:
 https://github.com/user-attachments/assets/b8057f32-f7ff-4854-82cd-d9fa62ee8073
 
-Result:
-
-The program successfully implemented and the expected output is
-verified.
+## Result:
+The program successfully implemented and the expected output is verified.
