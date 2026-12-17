@@ -21,11 +21,15 @@ Compute (n & (n - 1)).
 If the result is 0, then n is a power of two; otherwise, it is not.
 
 5.Display the result (true or false) and stop the program.
+  
 
 ## Program:
+```
 Program to check if an integer is a power of two
 Developed by: DEVADHAARINI D
 Register Number: 212223230040
+```
+```
 
 import java.util.Scanner;
 
@@ -37,6 +41,8 @@ public class Solution {
      return false;
      else
      return (n&(n-1))==0;
+     
+     
     }
 
     public static void main(String[] args) {
@@ -51,8 +57,12 @@ public class Solution {
     }
 }
 
+```
+
 ## Output:
-https://github.com/user-attachments/assets/5ad4dd66-64a4-4aff-b00d-a9d51f790f20
+<img width="403" height="198" alt="image" src="https://github.com/user-attachments/assets/5ad4dd66-64a4-4aff-b00d-a9d51f790f20" />
+
+
 
 ## Result:
 The program successfully implemented and the expected output is verified.
