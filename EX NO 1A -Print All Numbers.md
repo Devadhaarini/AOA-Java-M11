@@ -1,4 +1,4 @@
-# EX 1A Print All Numbers
+# EX 1A Print All Numbers 
 ## DATE: 07.10.2026
 ## AIM:
 To Write a Java program that takes an integer input N from the user and prints all the numbers from 1 to N, separated by spaces, on a single line..
@@ -19,36 +19,40 @@ While i <= N, print i followed by a space.
 
 Increment i by 1.
 
-End loop and stop the program.
+End loop and stop the program. 
+   
 
 ## Program:
+```
 Program to print numbers from 1 to N
 Developed by: DEVADHAARINI D
 Register Number: 212223230040
-
-import java.util.*;
-public class demo
+```
+```
+import java.util.*; 
+public class demo   
 {
-    public static void main(String args[])
+    public static void main(String args[]) 
     {
         int N,i;
         Scanner sc=new Scanner(System.in);
-        N=sc.nextInt();
+        N=sc.nextInt();  
         if(N<=0)
         {
             System.out.println("Invalid input. N must be greater than 0.");
-
+            
         }
         else{
             for(i=1;i<=N;i++){
-                System.out.print(i+" ");
+                System.out.print(i+" ");    
             }
         }
     }
 }
+```
 
 ## Output:
-https://github.com/user-attachments/assets/54163f54-8ab1-4383-ad7b-35428ac584b3
+<img width="425" height="152" alt="image" src="https://github.com/user-attachments/assets/54163f54-8ab1-4383-ad7b-35428ac584b3" />
 
 ## Result:
-The program successfully print all the numbers from 1 to N.
+The program successfully print all the numbers from 1 to N. 
