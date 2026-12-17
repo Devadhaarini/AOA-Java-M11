@@ -1,4 +1,4 @@
-# EX 1A Print All Numbers
+# EX 1A Print All Numbers 
 ## DATE: 07.10.2026
 ## AIM:
 To Write a Java program that takes an integer input N from the user and prints all the numbers from 1 to N, separated by spaces, on a single line..
@@ -19,40 +19,43 @@ While i <= N, print i followed by a space.
 
 Increment i by 1.
 
-End loop and stop the program.
+End loop and stop the program. 
+   
 
 ## Program:
+```
 Program to print numbers from 1 to N
 Developed by: DEVADHAARINI D
 Register Number: 212223230040
-
-import java.util.*;
-public class demo
+```
+```
+import java.util.*; 
+public class demo   
 {
-    public static void main(String args[])
+    public static void main(String args[]) 
     {
         int N,i;
         Scanner sc=new Scanner(System.in);
-        N=sc.nextInt();
+        N=sc.nextInt();  
         if(N<=0)
         {
             System.out.println("Invalid input. N must be greater than 0.");
-
+            
         }
         else{
             for(i=1;i<=N;i++){
-                System.out.print(i+" ");
+                System.out.print(i+" ");    
             }
         }
     }
 }
+```
 
 ## Output:
-https://github.com/user-attachments/assets/54163f54-8ab1-4383-ad7b-35428ac584b3
+<img width="425" height="152" alt="image" src="https://github.com/user-attachments/assets/54163f54-8ab1-4383-ad7b-35428ac584b3" />
 
 ## Result:
-The program successfully print all the numbers from 1 to N.
-
+The program successfully print all the numbers from 1 to N. 
 # EX 1B Power of 2
 ## DATE: 07.10.2026
 ## AIM:
@@ -76,11 +79,15 @@ Compute (n & (n - 1)).
 If the result is 0, then n is a power of two; otherwise, it is not.
 
 5.Display the result (true or false) and stop the program.
+  
 
 ## Program:
+```
 Program to check if an integer is a power of two
 Developed by: DEVADHAARINI D
 Register Number: 212223230040
+```
+```
 
 import java.util.Scanner;
 
@@ -92,8 +99,8 @@ public class Solution {
      return false;
      else
      return (n&(n-1))==0;
-
-
+     
+     
     }
 
     public static void main(String[] args) {
@@ -108,12 +115,15 @@ public class Solution {
     }
 }
 
+```
+
 ## Output:
-https://github.com/user-attachments/assets/5ad4dd66-64a4-4aff-b00d-a9d51f790f20
+<img width="403" height="198" alt="image" src="https://github.com/user-attachments/assets/5ad4dd66-64a4-4aff-b00d-a9d51f790f20" />
+
+
 
 ## Result:
-The program successfully implemented and the expected output is verified.
-
+The program successfully implemented and the expected output is verified. 
 # EX 1C Valid Pairs using Brute Force Approach
 ## DATE: 07.10.2026
 ## AIM:
@@ -141,12 +151,16 @@ check if the absolute difference |nums[i] - nums[j]| == k.
 
 If true, increment count by 1.
 
-5.Display the total count of such pairs and stop the program.
+5.Display the total count of such pairs and stop the program. 
 
 ## Program:
+```
 Program to count valid pairs with absolute difference k using Brute Force
 Developed by: DEVADHAARINI D
 Register Number: 212223230040
+```
+
+```
 
 import java.util.Scanner;
 public class CountPairsWithDifference {
@@ -159,7 +173,7 @@ public class CountPairsWithDifference {
                     count++;
                 }
             }
-
+            
         }
         return count;
     }
@@ -177,12 +191,15 @@ public class CountPairsWithDifference {
     }
 }
 
+```
+
 ## Output:
-https://github.com/user-attachments/assets/71cc1b06-d4e6-422a-8707-63a95b3a879b
+
+<img width="396" height="290" alt="image" src="https://github.com/user-attachments/assets/71cc1b06-d4e6-422a-8707-63a95b3a879b" />
+
 
 ## Result:
 The program successfully implemented and the expected output is verified.
-
 # EX 1D Sorted Array using Divide and Conquer Approach.
 ## DATE: 07.10.2026
 ## AIM:
@@ -205,13 +222,15 @@ If the total number of elements (m + n) is even, skip (m + n)/2 - 1 elements, th
 
 If (m + n) is odd, skip (m + n)/2 elements, then take the next smallest element as the median.
 
-5.Display the computed median and stop the program.
+5.Display the computed median and stop the program.  
 
 ## Program:
+```
 Program to find the median of two sorted arrays using Divide and Conquer
 Developed by: DEVADHAARINI D
 Register Number: 212223230040
-
+```
+```
 import java.util.Scanner;
 
 public class Solution {
@@ -273,25 +292,25 @@ public class Solution {
         // Find and display the median
         double median = sol.findMedianSortedArrays(nums1, nums2);
         System.out.println("Median of the two sorted arrays = " + median);
-
+        
         sc.close();
     }
 }
 
+```
+
 ## Output:
-https://github.com/user-attachments/assets/d430c9c0-0455-4220-811f-1a6ab58b32f7
+<img width="883" height="330" alt="image" src="https://github.com/user-attachments/assets/d430c9c0-0455-4220-811f-1a6ab58b32f7" />
 
 ## Result:
 The program successfully implemented and the expected output is verified.
-
-# EX 1E Integer Multiplication using Divide and Conquer Approach (Strassen’s algorithm).
+# EX 1E Integer Multiplication using Divide and Conquer Approach(Strassen’s algorithm).
 ## DATE: 07.10.2026
 ## AIM:
 To write a Java program to for given constraints.
 You are given two square matrices A and B of size n × n (where n is a power of 2). Your task is to compute their matrix product using Strassen’s Matrix Multiplication algorithm and return the resulting matrix.
 
 Unlike traditional matrix multiplication which takes O(n3)O(n^3)O(n3) time, Strassen’s algorithm improves this by reducing the number of recursive multiplications from 8 to 7, achieving approximately O(n2.81)O(n^{2.81})O(n2.81) complexity.
-
 ## Algorithm
 1.Start the program.
 Read the size n (power of 2) and input two n × n matrices A and B.
@@ -309,21 +328,27 @@ M5 = (A11 + A12) × B22
 M6 = (A21 - A11) × (B11 + B12)
 M7 = (A12 - A22) × (B21 + B22)
 
+
 4.Combine the results to form the resulting submatrices:
 
-C11 = M1 + M4 - M5 + M7
-C12 = M3 + M5
-C21 = M2 + M4
+C11 = M1 + M4 - M5 + M7  
+C12 = M3 + M5  
+C21 = M2 + M4  
 C22 = M1 + M3 - M2 + M6
+
 
 Then merge C11, C12, C21, C22 to get the final matrix C.
 
-5.Display the resultant matrix C as the product of A and B, and stop the program.
+5.Display the resultant matrix C as the product of A and B, and stop the program. 
+
 
 ## Program:
+```
 Program to multiply two matrices using Strassen's algorithm
 Developed by: DEVADHAARINI D
 Register Number: 212223230040
+```
+```
 
 import java.util.Scanner;
 
@@ -373,7 +398,7 @@ public class StrassenMatrix {
                 B22[i][j] = B[i+mid][j+mid];
             }
         }
-
+                
             int[][] M1 =strassen(add(A11,A22),add(B11,B22));
             int[][] M2 =strassen(add(A21,A22),B11);
             int[][] M3 =strassen(A11,subtract(B12,B22));
@@ -393,9 +418,12 @@ public class StrassenMatrix {
                     C[i+mid][j+mid] = C22[i][j];
                 }
             }
-
+        
                 return C;
             }
+        
+        
+    
 
     // Function to print matrix
     static void printMatrix(int[][] matrix) {
@@ -437,9 +465,10 @@ public class StrassenMatrix {
         printMatrix(result);
     }
 }
+```
 
 ## Output:
-https://github.com/user-attachments/assets/b8057f32-f7ff-4854-82cd-d9fa62ee8073
+<img width="493" height="452" alt="image" src="https://github.com/user-attachments/assets/b8057f32-f7ff-4854-82cd-d9fa62ee8073" />
 
 ## Result:
-The program successfully implemented and the expected output is verified.
+The program successfully implemented and the expected output is verified.           
